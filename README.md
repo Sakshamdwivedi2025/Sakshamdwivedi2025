@@ -89,12 +89,12 @@ Codeviant / Geatpec Electronics
 
 ---
 
-## 🤝 Let's Connect
 
-- GitHub: https://github.com/Sakshamdwivedi2025
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+## Connect With Me
 
-<p align="center">
-  <i>Building, learning and improving — one commit at a time.</i>
-</p>
+- **Email:** [sakshamdwivedi44623@gmail.com](mailto:sakshamdwivedi44623@gmail.com)
+- **LinkedIn:** [Saksham Dwivedi](https://www.linkedin.com/in/saksham-dwivedi-56a10125b)
+- **GitHub:** [Sakshamdwivedi2025](https://github.com/Sakshamdwivedi2025)
+
+I'm open to remote software engineering, full-stack development, and AI/ML internship opportunities.
+
